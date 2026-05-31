@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunshine Premium PG - Koramangala Bangalore. View pricing, amenities, host details, and reviews. Book your room online.">
+  <title>Sunshine Premium PG Koramangala | StayNear</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    /* Details Page Specific Styles */
+    .breadcrumb {
+      display: flex;
+      gap: var(--space-2);
+      font-size: var(--text-xs);
+      color: var(--text-muted);
+      margin-bottom: var(--space-4);
+      margin-top: calc(var(--navbar-height) + var(--space-6));
+    }
+    .breadcrumb a {
+      color: var(--text-muted);
+    }
+    .breadcrumb a:hover {
+      color: var(--accent);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 200px 200px;
+      gap: var(--space-2);
+      border-radius: var(--radius-2xl);
+      overflow: hidden;
+      margin-bottom: var(--space-6);
+    }
+    .gallery-item {
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+    .gallery-item:hover img {
+      transform: scale(1.03);
+    }
+    .details-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: var(--space-8);
+      align-items: start;
+    }
+    .sticky-sidebar {
+      position: sticky;
+      top: calc(var(--navbar-height) + 20px);
+      z-index: var(--z-raised);
+    }
+    .rating-bar {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--text-xs);
+    }
+    .rating-bar-wrap {
+      flex: 1;
+      height: 6px;
+      background: var(--bg-muted);
+      border-radius: var(--radius-full);
+      overflow: hidden;
+    }
+    .rating-bar-fill {
+      height: 100%;
+      background: #F59E0B;
+    }
+    @media (max-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 200px;
+      }
+      .gallery-item.main {
+        grid-column: span 2;
+        height: 250px;
+      }
+      .gallery-item:not(.main) {
+        display: none;
+      }
+      .details-layout {
+        grid-template-columns: 1fr;
+      }
+      .sticky-sidebar {
+        position: relative;
+        top: 0;
+      }
+    }
+  </style>
+</head>
+<body style="background: var(--bg-surface);">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="brand-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+          <polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+      </div>
+      <span>StayNear</span>
+    </a>
+    
+    <div class="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="search-results.html">Search PGs</a>
+      <a href="ai-assistant.html">AI Assistant</a>
+      <a href="student-dashboard.html">Dashboard</a>
+    </div>
+
+    <div class="navbar-actions">
+      <a href="auth.html" class="btn btn-ghost btn-sm">Login</a>
+      <a href="auth.html" class="btn btn-primary btn-sm">Sign Up</a>
+      <button class="navbar-mobile-toggle" aria-label="Toggle Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-bottom: var(--space-16);">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>&gt;</span>
+      <a href="search-results.html">Bangalore PGs</a>
+      <span>&gt;</span>
+      <span style="color: var(--text-primary);">Sunshine Premium PG</span>
+    </div>
+
+    <!-- Image Gallery Masonry -->
+    <div class="gallery-grid">
+      <div class="gallery-item main" style="grid-row: span 2;">
+        <div style="width:100%; height:100%; background: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 100%);"></div>
+      </div>
+      <div class="gallery-item">
+        <div style="width:100%; height:100%; background: linear-gradient(135deg, #1E1B4B 0%, #4F46E5 100%);"></div>
+      </div>
+      <div class="gallery-item">
+        <div style="width:100%; height:100%; background: linear-gradient(135deg, #311042 0%, #7C3AED 100%);"></div>
+      </div>
+      <div class="gallery-item">
+        <div style="width:100%; height:100%; background: linear-gradient(135deg, #065F46 0%, #10B981 100%);"></div>
+      </div>
+      <div class="gallery-item" style="position: relative;">
+        <div style="width:100%; height:100%; background: linear-gradient(135deg, #D97706 0%, #F59E0B 100%);"></div>
+        <div style="position: absolute; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; color:white; font-weight:bold; font-size:14px;">
+          View All Photos (12)
+        </div>
+      </div>
+    </div>
+
+    <!-- Details Title Header -->
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--space-6); flex-wrap: wrap; gap: var(--space-4);">
+      <div>
+        <div style="display: flex; gap: var(--space-2); align-items: center; margin-bottom: var(--space-2);">
+          <span class="badge badge-success">✓ Verified PG</span>
+          <span class="badge badge-purple">✨ Superhost</span>
+        </div>
+        <h1 class="display-md" style="font-weight: 800; margin-bottom: var(--space-2);">Sunshine Premium PG</h1>
+        <p style="color: var(--text-secondary); font-size: var(--text-sm); display: flex; align-items: center; gap: 4px;">
+          📍 Koramangala 4th Block, Bangalore (0.5 km from Christ University)
+        </p>
+      </div>
+
+      <div style="display: flex; gap: var(--space-3);">
+        <button class="btn btn-outline" style="padding: 8px 16px;">📤 Share</button>
+        <button class="btn btn-outline" style="padding: 8px 16px;">❤️ Save</button>
+      </div>
+    </div>
+
+    <!-- Highlights chips -->
+    <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-8); border-bottom: 1px solid var(--border); padding-bottom: var(--space-6);">
+      <span class="chip active" style="cursor: default;">📶 High-Speed WiFi Included</span>
+      <span class="chip active" style="cursor: default;">🍲 Veg/Non-Veg Meals (3x)</span>
+      <span class="chip active" style="cursor: default;">❄️ AC Rooms Available</span>
+      <span class="chip active" style="cursor: default;">🛡️ 24/7 Security & Biometrics</span>
+    </div>
+
+    <!-- Main Two-Column Layout -->
+    <div class="details-layout">
+      <!-- Left Column: Details -->
+      <div style="display: flex; flex-direction: column; gap: var(--space-8);">
+        <!-- About -->
+        <div>
+          <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-3);">About this PG</h3>
+          <p class="text-secondary" style="line-height: var(--leading-relaxed);">
+            Located in the heart of Koramangala, Sunshine Premium PG offers fully-furnished student accommodation. We focus on premium luxury living with strict security, modern interior aesthetics, and high cleanliness standards. Perfect for students attending Christ University or young IT professionals working near HSR or Koramangala.
+          </p>
+        </div>
+
+        <!-- Room Types & Pricing Table -->
+        <div>
+          <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-3);">Room Availability & Pricing</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Room Configuration</th>
+                  <th>Occupancy</th>
+                  <th>Monthly Rent</th>
+                  <th>Availability</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-weight: bold;">Single Sharing Room (AC)</td>
+                  <td>1 Guest</td>
+                  <td>₹12,500/mo</td>
+                  <td><span class="badge badge-warning">2 Beds Left</span></td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Double Sharing Room (AC)</td>
+                  <td>2 Guests</td>
+                  <td>₹8,500/mo</td>
+                  <td><span class="badge badge-success">Available</span></td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">Triple Sharing Room (Non-AC)</td>
+                  <td>3 Guests</td>
+                  <td>₹6,800/mo</td>
+                  <td><span class="badge badge-danger">Filled</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Amenities Grid -->
+        <div>
+          <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-4);">Amenities Offered</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: var(--space-3);">
+            <div class="amenity-tag">📶 High-Speed WiFi</div>
+            <div class="amenity-tag">❄️ Air Conditioning</div>
+            <div class="amenity-tag">🍲 Meals Included</div>
+            <div class="amenity-tag">🧼 Daily Housekeeping</div>
+            <div class="amenity-tag">⚡ Power Backup</div>
+            <div class="amenity-tag">📹 CCTV Security</div>
+            <div class="amenity-tag">🚗 Covered Parking</div>
+            <div class="amenity-tag">🏋️ Mini Gym Access</div>
+            <div class="amenity-tag">📚 Study Lounge</div>
+            <div class="amenity-tag">💧 Water Purifier</div>
+            <div class="amenity-tag">🚿 Geyser Hot Water</div>
+            <div class="amenity-tag">👕 Laundry Machines</div>
+          </div>
+        </div>
+
+        <!-- House Rules -->
+        <div>
+          <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-3);">House Rules</h3>
+          <ul style="padding-left: var(--space-5); color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-sm);">
+            <li>🚭 Smoking & Alcohol strictly prohibited on premises.</li>
+            <li>🔑 Gate closes at 10:30 PM (permission required for late entry).</li>
+            <li>👥 Visitors allowed in lounge only (9:00 AM - 9:00 PM).</li>
+            <li>📄 Govt ID & College Proof mandatory before check-in.</li>
+            <li>🗓️ 1-month advance notice required prior to check-out.</li>
+          </ul>
+        </div>
+
+        <!-- Location Landmarks -->
+        <div>
+          <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-3);">Location & Landmarks</h3>
+          <div style="height: 200px; border-radius: var(--radius-xl); background: linear-gradient(135deg, #E2E8F0 0%, #CBD5E1 100%); display:flex; align-items:center; justify-content:center; color: var(--text-secondary); font-weight: bold; margin-bottom: var(--space-4);">
+            📍 Interactive Map View
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4);">
+            <div>
+              <h5 style="margin-bottom: 2px;">Christ University</h5>
+              <p style="font-size: 12px; color: var(--text-muted);">0.5 km (5 mins walk)</p>
+            </div>
+            <div>
+              <h5 style="margin-bottom: 2px;">Koramangala Metro Station</h5>
+              <p style="font-size: 12px; color: var(--text-muted);">1.2 km (12 mins walk)</p>
+            </div>
+            <div>
+              <h5 style="margin-bottom: 2px;">Forum Mall Koramangala</h5>
+              <p style="font-size: 12px; color: var(--text-muted);">0.8 km (8 mins walk)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Host Info Card -->
+        <div class="card-flat" style="display: flex; gap: var(--space-4); align-items: center;">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: #10B981; color: white; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold;">RK</div>
+          <div style="flex:1;">
+            <h4 style="margin: 0; font-size: var(--text-base); font-weight: var(--weight-bold);">Rajesh Kumar</h4>
+            <p style="margin: 0; font-size: var(--text-xs); color: var(--text-muted);">Property Owner · Superhost since 2024</p>
+            <p style="margin: 4px 0 0; font-size: 11px; color: var(--text-secondary);">💬 Response rate: 98% · Response time: within 1 hour</p>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="alert('Message feature simulated!')">Contact Host</button>
+        </div>
+
+        <!-- Reviews Section -->
+        <div>
+          <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-4);">Overall Ratings & Reviews</h3>
+          <div style="display: grid; grid-template-columns: 1fr 2fr; gap: var(--space-8); margin-bottom: var(--space-6); align-items: center;">
+            <div style="text-align: center;">
+              <h4 style="font-size: 48px; font-weight: 800; line-height: 1; color: var(--text-primary); margin-bottom: 4px;">4.8</h4>
+              <div style="color: #F59E0B; font-size: 18px; margin-bottom: var(--space-2);">★★★★★</div>
+              <p style="font-size: 12px; color: var(--text-muted);">Based on 124 reviews</p>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+              <div class="rating-bar">
+                <span style="width: 40px;">5 Stars</span>
+                <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width: 82%;"></div></div>
+                <span style="width: 30px; text-align: right;">82%</span>
+              </div>
+              <div class="rating-bar">
+                <span style="width: 40px;">4 Stars</span>
+                <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width: 14%;"></div></div>
+                <span style="width: 30px; text-align: right;">14%</span>
+              </div>
+              <div class="rating-bar">
+                <span style="width: 40px;">3 Stars</span>
+                <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width: 3%;"></div></div>
+                <span style="width: 30px; text-align: right;">3%</span>
+              </div>
+              <div class="rating-bar">
+                <span style="width: 40px;">2 Stars</span>
+                <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width: 1%;"></div></div>
+                <span style="width: 30px; text-align: right;">1%</span>
+              </div>
+              <div class="rating-bar">
+                <span style="width: 40px;">1 Star</span>
+                <div class="rating-bar-wrap"><div class="rating-bar-fill" style="width: 0%;"></div></div>
+                <span style="width: 30px; text-align: right;">0%</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+            <!-- Review 1 -->
+            <div class="review-card" style="padding: var(--space-5);">
+              <div class="review-card-header">
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: #3B82F6; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size:12px;">PS</div>
+                <div class="review-card-author">
+                  <h4 style="font-size: 13px;">Priya Sharma</h4>
+                  <p style="font-size: 10px;">Christ University Student · June 2026</p>
+                </div>
+                <span style="color: #F59E0B; font-size: 12px;">★★★★★</span>
+              </div>
+              <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin: 0;">
+                "Excellent food options, strict security measures, and the high-speed wifi is incredibly reliable for assignments. Close proximity to Christ University is the best part!"
+              </p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card" style="padding: var(--space-5);">
+              <div class="review-card-header">
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: #8B5CF6; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size:12px;">AM</div>
+                <div class="review-card-author">
+                  <h4 style="font-size: 13px;">Aarav Mehta</h4>
+                  <p style="font-size: 10px;">IIT Delhi Student · May 2026</p>
+                </div>
+                <span style="color: #F59E0B; font-size: 12px;">★★★★☆</span>
+              </div>
+              <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5; margin: 0;">
+                "Good room dimensions and daily cleaning service. The double sharing layout gives you sufficient private space. Rent includes everything, so no hidden charges."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Sticky Booking Card -->
+      <div class="sticky-sidebar">
+        <div class="card" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); background: var(--bg-surface); box-shadow: var(--shadow-lg);">
+          <div>
+            <span style="font-size: 24px; font-weight: bold; color: var(--text-primary);">₹8,500</span>
+            <span style="font-size: var(--text-xs); color: var(--text-muted);">/month</span>
+          </div>
+
+          <form style="display: flex; flex-direction: column; gap: var(--space-4);">
+            <div class="input-group">
+              <label for="room-select">Select Configuration</label>
+              <select id="room-select" class="select" onchange="updatePrice(this.value)">
+                <option value="8500">Double Sharing Room (AC) - ₹8,500</option>
+                <option value="12500">Single Sharing Room (AC) - ₹12,500</option>
+                <option value="6800">Triple Sharing Room (Non-AC) - ₹6,800</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="movein">Expected Move-in Date</label>
+              <input type="date" id="movein" class="input" value="2026-06-19">
+            </div>
+
+            <div class="input-group">
+              <label for="duration">Duration of Stay</label>
+              <select id="duration" class="select">
+                <option>3 Months</option>
+                <option selected>6 Months</option>
+                <option>12 Months</option>
+              </select>
+            </div>
+
+            <div style="font-size: 12px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 6px; background: var(--bg-muted); padding: var(--space-3); border-radius: var(--radius-md);">
+              <div style="display:flex; justify-content: space-between;">
+                <span>Security Deposit</span>
+                <span style="font-weight: bold;">₹8,500 (1 Month)</span>
+              </div>
+              <div style="display:flex; justify-content: space-between; border-top: 1px solid var(--border); padding-top: 4px;">
+                <span>Processing Fees</span>
+                <span style="font-weight: bold; color: var(--success);">₹0 (Zero Brokerage)</span>
+              </div>
+            </div>
+
+            <a href="auth.html" class="btn btn-primary btn-lg" style="width: 100%; text-align: center;">Request Booking</a>
+            <button type="button" class="btn btn-outline" style="width: 100%;" onclick="alert('Inquiry sent to Rajesh Kumar!')">Message Host</button>
+          </form>
+
+          <p style="font-size: 10px; color: var(--text-muted); text-align: center; margin: 0;">
+            🛡️ Safe Book Guarantee: Deposit held in escrow until check-in. Cancel free up to 72 hours before check-in.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Similar PGs carousel -->
+    <div class="reveal" style="margin-top: var(--space-12);">
+      <h3 style="font-size: var(--text-lg); font-weight: var(--weight-bold); margin-bottom: var(--space-6);">Similar Properties Nearby</h3>
+      <div class="snap-x" style="display: flex; gap: var(--space-4); overflow-x: auto; padding-bottom: 10px;">
+        <!-- PG 1 -->
+        <div class="pg-card" style="width: 280px; flex-shrink: 0;" onclick="location.href='pg-details.html'">
+          <div class="pg-card-img-wrap" style="height: 140px;">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #1E1B4B 0%, #4F46E5 100%);"></div>
+          </div>
+          <div style="padding: var(--space-4);">
+            <h4 style="font-size: var(--text-sm); font-weight: bold; margin-bottom: 2px;">Green Valley Residence</h4>
+            <p style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px;">BTM Layout · 1.2 km away</p>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: bold;">₹7,200/mo</span>
+              <span style="color: #F59E0B; font-size:12px;">★ 4.6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PG 2 -->
+        <div class="pg-card" style="width: 280px; flex-shrink: 0;" onclick="location.href='pg-details.html'">
+          <div class="pg-card-img-wrap" style="height: 140px;">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #311042 0%, #7C3AED 100%);"></div>
+          </div>
+          <div style="padding: var(--space-4);">
+            <h4 style="font-size: var(--text-sm); font-weight: bold; margin-bottom: 2px;">Urban Nest PG</h4>
+            <p style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px;">HSR Layout · 2.0 km away</p>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: bold;">₹9,500/mo</span>
+              <span style="color: #F59E0B; font-size:12px;">★ 4.9</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PG 3 -->
+        <div class="pg-card" style="width: 280px; flex-shrink: 0;" onclick="location.href='pg-details.html'">
+          <div class="pg-card-img-wrap" style="height: 140px;">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #065F46 0%, #10B981 100%);"></div>
+          </div>
+          <div style="padding: var(--space-4);">
+            <h4 style="font-size: var(--text-sm); font-weight: bold; margin-bottom: 2px;">Skyline Luxury PG</h4>
+            <p style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px;">Indiranagar · 3.5 km away</p>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: bold;">₹12,000/mo</span>
+              <span style="color: #F59E0B; font-size:12px;">★ 4.7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="brand-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            </div>
+            <span>StayNear</span>
+          </div>
+          <p class="footer-desc">
+            StayNear is India's leading digital platform for verified student hostels and PG accommodations. Finding premium homes has never been easier.
+          </p>
+          <div class="footer-social">
+            <a href="#">🐦</a>
+            <a href="#">💼</a>
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="search-results.html">Search PGs</a>
+            <a href="ai-assistant.html">AI Assistant</a>
+            <a href="auth.html">Register Property</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Support</h4>
+          <div class="footer-links">
+            <a href="#">Help Center</a>
+            <a href="#">Safety Guidelines</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Join Newsletter</h4>
+          <p style="font-size: var(--text-xs); color: rgba(255,255,255,0.5); margin-bottom: var(--space-3);">Stay updated with new listings and budget discounts near your campus.</p>
+          <div style="display: flex; gap: var(--space-2);">
+            <input type="email" placeholder="Your Email" class="input" style="background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.15); color: white; padding: 8px 12px; font-size: 12px; border-radius: var(--radius-md);">
+            <button class="btn btn-primary btn-sm" style="padding: 8px 14px;">Join</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 StayNear Accommodation Marketplace. All rights reserved.</p>
+        <p>Built with ❤️ for Students and PG Owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Live price update simulation
+    function updatePrice(val) {
+      const priceSpan = document.querySelector('.sticky-sidebar span');
+      priceSpan.textContent = '₹' + parseInt(val).toLocaleString('en-IN');
+      
+      const depositSpan = document.querySelector('.sticky-sidebar div div span[style*="font-weight: bold"]');
+      depositSpan.textContent = '₹' + parseInt(val).toLocaleString('en-IN') + ' (1 Month)';
+    }
+  </script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
